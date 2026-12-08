@@ -1,4 +1,4 @@
-# Scope — AI Company Research Assistent
+# Scope — AI Company Research Assistant
 
 > An AI-powered company research assistant that scans any company's public
 > footprint, surfaces competitors, and compiles a downloadable dossier — all
